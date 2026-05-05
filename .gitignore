@@ -3,3 +3,4 @@ dist/
 .DS_Store
 output-playwright-proofcart-flow.png
 output-playwright-proofcart-pending.png
+.vercel
